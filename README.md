@@ -1,30 +1,24 @@
-# 📊 Credit Scoring Predictivo con Machine Learning
+# 📊 Sistema de Evaluación de Riesgo Crediticio (Credit Scoring)
 
-Este repositorio contiene la implementación end-to-end de un modelo de riesgo crediticio para predecir el impago (*default*) en préstamos de consumo.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://credit-scoring-daniel.streamlit.app)
 
-## 📈 Resumen de Resultados
-
-Se evaluaron múltiples enfoques de aprendizaje automático, siendo **Random Forest con balanceo de clases** el de mejor desempeño general:
-
-| Modelo | Configuración | Exactitud (Accuracy) |
-| :--- | :--- | :--- |
-| Regresión Logística Base | Sin escalamiento | 69.47% |
-| Regresión Logística Escala | StandardScaler | 71.16% |
-| Random Forest Standard | 100 estimadores | 74.19% |
-| **Random Forest Balanceado** | **Class Weight Balanced** | **75.53%** |
-
-## 🔑 Variables Clave (Feature Importance)
-
-El **73.86%** del peso de la decisión está concentrado en 4 atributos principales:
-
-* **Age (Edad):** 20.77%
-* **Seniority (Antigüedad Laboral):** 19.33%
-* **Amount (Monto del Préstamo):** 18.21%
-* **Income (Ingreso Mensual):** 15.55%
-
-## 🛠️ Tecnologías Utilizadas
-* Python (Pandas, NumPy, Scikit-Learn)
-* Google Colab & WeasyPrint (Generación de reportes PDF)
+🚀 **Aplicación Web en vivo:** [https://credit-scoring-daniel.streamlit.app](https://credit-scoring-daniel.streamlit.app)
 
 ---
-*Para ver el análisis de sensibilidad y la estrategia de revisión manual para casos limítrofes, consulte el archivo PDF del reporte técnico adjunto en este repositorio.*
+
+## 📝 Descripción del Proyecto
+Este proyecto desarrolla una solución *end-to-end* de Machine Learning para la predicción de impago (*default*) en créditos de consumo. El modelo evalúa el perfil financiero y socioeconómico de los solicitantes para clasificar la viabilidad de la concesión del crédito y calcular el porcentaje de confianza predictiva en tiempo real.
+
+## 🛠️ Tecnologías y Librerías Utilizadas
+* **Lenguaje:** Python
+* **Análisis de Datos:** Pandas, NumPy
+* **Machine Learning:** Scikit-Learn (Random Forest, Regresión Logística)
+* **Despliegue Web:** Streamlit, Streamlit Cloud
+* **Persistencia del Modelo:** Joblib
+
+## 🚀 Instalación y Ejecución Local
+
+1. Clonar el repositorio:
+   ```bash
+   git clone [https://github.com/daniel-carranza-data/credit-scoring-machine-learning.git](https://github.com/daniel-carranza-data/credit-scoring-machine-learning.git)
+   cd credit-scoring-machine-learning
